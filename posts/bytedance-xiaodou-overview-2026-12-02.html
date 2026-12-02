@@ -33,6 +33,10 @@
     font-size: clamp(38px, 8vw, 56px); line-height: 1.15; margin: 0 0 16px; color: var(--text);
     letter-spacing: .02em; font-weight: 800;
   }
+  .title-row { display: inline-flex; align-items: center; gap: 16px; margin: 0 0 16px; }
+  .title-row h1 { margin: 0; }
+  .app-icon { display: block; flex: none; border-radius: 22%; box-shadow: var(--shadow); }
+  .hero .app-icon { width: clamp(42px, 8vw, 54px); height: clamp(42px, 8vw, 54px); }
   .hero .tagline { font-size: 17px; color: #42464D; margin: 0 auto 26px; max-width: 640px; }
   .hero .statusbar {
     display: inline-flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center;
@@ -140,6 +144,8 @@
     font-weight: 800;
   }
   article.post h1.repo { letter-spacing: -.01em; word-break: break-all; }
+  article.post .title-row { display: flex; margin: 0 0 12px; }
+  article.post .app-icon { width: clamp(30px, 5.4vw, 40px); height: clamp(30px, 5.4vw, 40px); }
   article.post .meta { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
   .pick-badge {
     color: #FFFFFF; border-radius: var(--radius-pill);
@@ -194,7 +200,10 @@
   <a class="backlink" href="../index.html#card-bytedance-xiaodou-overview-2026-12-02">← 返回首页</a>
   <article class="post">
     <p class="kicker">Overview // 总览帖</p>
-    <h1>字节跳动小豆调研：豆包的个人智能体，生态先长在邀请码上</h1>
+    <div class="title-row">
+      <img class="app-icon" src="../assets/app-icon.png" alt="小豆 App 官方图标">
+      <h1>字节跳动小豆调研：豆包的个人智能体，生态先长在邀请码上</h1>
+    </div>
     <p class="meta">发布于 2026-12-02 · 最后更新 2026-12-02 · 调研范围：GitHub 公开仓库 + 公开报道 · 入选项目 13 个（另附同名排除清单与未证实清单）</p>
 
     <p class="lede">2026 年 11 月 24 日，豆包旗下的个人 AI 助理「小豆」正式开启邀请制公测。它是字节跳动在「个人智能体（Personal Agent）」方向的探索性产品：独立于豆包主端的 App，核心差异是「主动服务」——你不发起对话，它也能推送提醒、跟进任务、替你办事。这一天，距离 Meta 发布同类产品 Muse（2026-09-08）、OpenAI 发布 Dots（2026-09-29）、Manus 发布 Cue（2026-09-28）不过两个多月；第二天（11 月 25 日），阿里千问 Go 也开放了代打电话。本文基于 2026-12-02 对 GitHub 的多关键词检索与公开报道核验，梳理小豆的产品身份，并盘点公测首周长出来的全部社区生态：入选 13 个项目，每个项目在本站都有一篇单独的帖子。</p>
