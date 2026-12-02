@@ -195,9 +195,9 @@
   <article class="post">
     <p class="kicker">Overview // 总览帖</p>
     <h1>字节跳动小豆调研：豆包的个人智能体，生态先长在邀请码上</h1>
-    <p class="meta">发布于 2026-12-02 · 调研范围：GitHub 公开仓库 + 公开报道 · 入选项目 6 个（另附同名排除清单与未证实清单）</p>
+    <p class="meta">发布于 2026-12-02 · 调研范围：GitHub 公开仓库 + 公开报道 · 入选项目 9 个（另附同名排除清单与未证实清单）</p>
 
-    <p class="lede">2026 年 11 月 24 日，豆包旗下的个人 AI 助理「小豆」正式开启邀请制公测。它是字节跳动在「个人智能体（Personal Agent）」方向的探索性产品：独立于豆包主端的 App，核心差异是「主动服务」——你不发起对话，它也能推送提醒、跟进任务、替你办事。这一天，距离 Meta 发布同类产品 Muse（2026-09-08）、OpenAI 发布 Dots（2026-09-29）、Manus 发布 Cue（2026-09-28）不过两个多月；第二天（11 月 25 日），阿里千问 Go 也开放了代打电话。本文基于 2026-12-02 对 GitHub 的多关键词检索与公开报道核验，梳理小豆的产品身份，并盘点公测首周长出来的全部社区生态：入选 6 个项目，每个项目在本站都有一篇单独的帖子。</p>
+    <p class="lede">2026 年 11 月 24 日，豆包旗下的个人 AI 助理「小豆」正式开启邀请制公测。它是字节跳动在「个人智能体（Personal Agent）」方向的探索性产品：独立于豆包主端的 App，核心差异是「主动服务」——你不发起对话，它也能推送提醒、跟进任务、替你办事。这一天，距离 Meta 发布同类产品 Muse（2026-09-08）、OpenAI 发布 Dots（2026-09-29）、Manus 发布 Cue（2026-09-28）不过两个多月；第二天（11 月 25 日），阿里千问 Go 也开放了代打电话。本文基于 2026-12-02 对 GitHub 的多关键词检索与公开报道核验，梳理小豆的产品身份，并盘点公测首周长出来的全部社区生态：入选 9 个项目，每个项目在本站都有一篇单独的帖子。</p>
 
     <h2>一、产品身份：小豆 ≠ 豆包主端</h2>
     <p>先把最容易混的一点说清：<strong>小豆是独立 App，不是豆包主端的一个功能</strong>。它的界面更精简，只有「对话 / 猜你想要 / 帮你跟进 / 关于你」四大板块；豆包方面称，小豆的相关能力后续将逐步开放、落地至豆包主端。公测开启时间与产品定位的来源为每日经济新闻 2026-11-26 的实测报道。当前阶段为<strong>邀请制</strong>：没有邀请码，进不去——这一条直接决定了它的社区生态长什么样（见第四节）。</p>
@@ -218,7 +218,7 @@
     <h2>四、社区生态：四个项目围着邀请码转</h2>
     <p><strong>邀请码生态（4 个）</strong>构成了一条完整的数据链。<a href="good1uck-xiaodou-codes.html">good1uck/xiaodou-codes</a>（30★）在公测当天上线，从 X 的公开分享帖收集邀请码，汇成一份 codes.json——它是全生态的数据源头。下游的 <a href="fizzeat-xiaodou-invite-watch.html">FizzEat/xiaodou-invite-watch</a>（25★）直接读这份 JSON，只筛最近 15 分钟「可能可用」的候选弹窗提醒；研究所的邀请码雷达（见 NO.006）消费的也是同一份数据。同日还出现了第二个同名抓码站 <a href="zou-git0324-xiaodou-codes.html">Zou-git0324/xiaodou-codes</a>（6★，无 README、来源不透明，本站收录只为呈现生态全貌）；<a href="godai-master-xiaodou-invite.html">GodAI-Master/xiaodou-invite</a>（3★）则把散落在 X、微博、小红书、LINUX DO 的找码路径整理成导航——当抓码站多到需要导航，「找码」就已经成了一门手艺。</p>
     <p><strong>应用集成（1 个）</strong>：<a href="jasonshenn-doubao-xiaodou-tesla.html">JasonShenn/DouBao-XiaoDou-Tesla</a>（4★）是唯一「拿智能体干正事」的入选项目——特斯拉推流数据进自有服务器，豆包 / 小豆 Agent 按规则判断、经 Bark 推送提醒，作者自述已在真车跑通。它同时用豆包主端与小豆，本站如实标注。</p>
-    <p><strong>指南与研究（1 个）</strong>：<a href="liudali333-xiaodou-lab.html">liudali333/xiaodou-lab</a>（3★）「小豆研究所」不抢码，而是以三本「皮书」记录普通人用小豆做个人助理与 AI 商业实践的过程，是生态里唯一的独立研究型项目。</p>
+    <p><strong>指南与研究（4 个）</strong>：<a href="liudali333-xiaodou-lab.html">liudali333/xiaodou-lab</a>（3★）「小豆研究所」不抢码，而是以三本「皮书」记录普通人用小豆做个人助理与 AI 商业实践的过程，是生态里第一个独立研究型项目。公测次日起又接连出现三个同名的 awesome-xiaodou 仓库：<a href="fangx-ai-awesome-xiaodou.html">Fangx-AI/awesome-xiaodou</a>（2★）的「小豆皇帝模拟器」把玩法做成可粘贴进 App 的 Skill 包，是生态里第一个在 App 内部被消费的项目；<a href="xuanmaosen-lab-awesome-xiaodou.html">xuanmaosen-lab/awesome-xiaodou</a>（0★）是自称真机实测的指令库，附带一份作者单方扒出的四档订阅价格表（未获官方证实，本站只转述）；<a href="wowowuyun-boop-awesome-xiaodou.html">wowowuyun-boop/awesome-xiaodou</a>（0★）是带证据分级的中文资料库，同样以「皮书」组织内容。指南类一周内从 1 个涨到 4 个——社区的注意力正从邀请码转向使用方法。</p>
 
     <h2>五、撞名甄别：「小豆」是个通用词</h2>
     <p class="warn">最容易误入的一个：<strong>xiaodou-official/xiaodou-open-platform</strong>（763★）与同组织的 xiaodou-market（275★）。名字里带着「official」，实则是「小豆支付」——一套个人支付接口与数字商品发卡平台（README 经核验），与字节跳动、豆包、小豆 App 毫无关系。全网星数最高的两个「xiaodou」仓库都是它，而真正属于小豆 App 的项目最高只有 30★。检索小豆时不甄别撞名，结论会整个跑偏。</p>
@@ -236,7 +236,7 @@
     <h2>七、结论与观察</h2>
     <p><strong>第一，邀请制决定生态的第一形态。</strong>Muse、Dots、Cue 的社区生态分别长在 SDK、连接器与技能上；小豆什么公开通道都没给，生态就只能先长在邀请码上——抓码、提醒、导航、雷达，一条链全围着一份 codes.json。这不是社区「不正经」，是官方留的口子决定的。</p>
     <p><strong>第二，数据源头只有一个，这是生态的脆弱点。</strong>下游项目全部消费 good1uck 一份 JSON，它停更，全链停摆。观察小豆生态何时「长大」，标志之一就是出现不依赖邀请码数据的项目变多——比如 NO.005 那种真实场景集成。</p>
-    <p><strong>第三，体量还小，但时间戳很密。</strong>6 个入选项目全部创建于公测开启后 4 天内（2026-11-24 至 11-27）。星数最高 30★，与另外三站动辄数千星的生态不在一个量级——小豆公测才一周多，本站的任务是把起点记准，而不是把声量说大。本站将每日更新，持续跟踪入选项目的星数变化与新项目入选。</p>
+    <p><strong>第三，体量还小，但时间戳很密。</strong>9 个入选项目全部创建于公测开启后 4 天内（2026-11-24 至 11-27）。星数最高 30★，与另外三站动辄数千星的生态不在一个量级——小豆公测才一周多，本站的任务是把起点记准，而不是把声量说大。本站将每日更新，持续跟踪入选项目的星数变化与新项目入选。</p>
 
     <p class="note">数据来源与方法：GitHub 多关键词检索（「xiaodou」「小豆」「doubao agent」「doubao skills」「豆包」「bytedance xiaodou」等，每组按星数取前 15 条；其中「小豆」组总命中 1481 条、「豆包」组 2616 条，长尾以撞名与无关内容为主，未逐一穷尽）+ org:bytedance / org:volcengine 定向检索（零命中）+ 入选与重点排除仓库 README 原文核验 + 每日经济新闻 2026-11-26 实测报道。文中 stars/forks 为 2026-12-02 检索时点数值。本站与字节跳动、豆包均无隶属关系；小豆为邀请制公测产品，邀请码类项目的可用性请以官方口径为准。</p>
   </article>
